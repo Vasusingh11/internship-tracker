@@ -30,8 +30,8 @@ venv\Scripts\activate      # On Windows
 pip install -r requirements.txt
 python -m backend.app      # Starts the backend server on http://127.0.0.1:5000
 ```
-### Ensure you have a valid .env file with your MySQL connection string: 
-DATABASE_URL=mysql+pymysql://username:password@localhost/job_tracker_db
+### Copy `.env.example` to `.env` and fill in your own values, including your MySQL connection string:
+DATABASE_URI=mysql+pymysql://username:password@localhost/job_tracker_db
 
 ### Frontend Setup
 ```bash
